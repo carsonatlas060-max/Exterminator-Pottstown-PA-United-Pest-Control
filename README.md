@@ -12,5 +12,7 @@ Our process begins with a careful inspection to identify the problem areas. From
 With years of experience and a commitment to customer satisfaction, United Pest Control is the trusted choice for pest control and extermination in Pottstown, PA. Whether you need a one-time service or ongoing pest prevention, we provide dependable results that give you peace of mind.
 
 📍 Address: 1336 S Hanover St, Pottstown, PA 19465
+
 📞 Phone: (610) 546-0564
+
 🔗 Google Business Profile:  https://maps.app.goo.gl/AqxixJuYx2yabVpk6
